@@ -1,0 +1,25 @@
+{
+  "name": "random-string-app",
+  "version": "1.0.0",
+  "description": "A TypeScript application that generates a random string and outputs it with timestamps every 5 seconds",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "keywords": ["typescript", "random", "uuid", "timer"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "uuid": "^11.1.0"
+  }
+}
